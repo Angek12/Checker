@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: scam-sms-checker
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health/
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false # Paste a PostgreSQL address here. Never put it in GitHub.

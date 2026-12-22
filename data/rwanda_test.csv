@@ -1,0 +1,41 @@
+id,text,language,label,family,source,reviewed
+t1,"Good day, I am calling from the network office about your line. Kindly text back the numbers on your screen before noon.",en,scam,rwanda_test,synthetic,no
+t2,"Bro I did a transfer to the wrong person and it was you, please reverse it to my wife's number.",en,scam,rwanda_test,synthetic,no
+t3,"You were chosen for the scholarship. To release the funds we need 6,500 RWF for file opening.",en,scam,rwanda_test,synthetic,no
+t4,"The package from your friend in Dubai is held at customs, clear 45,000 RWF and we deliver.",en,scam,rwanda_test,synthetic,no
+t5,"This is the headteacher. Your daughter fell and the clinic wants 38,000 RWF now.",en,scam,rwanda_test,synthetic,no
+t6,Irembo support: read us the WhatsApp code you got so we finish your application.,en,scam,rwanda_test,synthetic,no
+t7,Your card has been restricted. Confirm your details here http://example.net/bk-secure,en,scam,rwanda_test,synthetic,no
+t8,Receive money on your phone for us and keep 10% of every transfer. Easy job.,en,scam,rwanda_test,synthetic,no
+t9,"You received 40,000 RWF. New balance 40,000 RWF. If this was an error call 07XXXXXXXX to return it.",en,scam,rwanda_test,synthetic,no
+t10,Dial *21*07XXXXXXXX# and press yes to receive your bonus.,en,scam,rwanda_test,synthetic,no
+t11,Turi ku biro by'umuyoboro wawe. Twandikire imibare ubona kuri telefone mbere ya saa sita.,rw,scam,rwanda_test,synthetic,no
+t12,"Muvandi, amafaranga yanjye yagiye kuri nimero yawe ntabishaka. Yohereze ku ya mugenzi wanjye.",rw,scam,rwanda_test,synthetic,no
+t13,"Wahawe buruse. Kugira ngo dosiye ifungurwe hakenewe 6,500 RWF.",rw,scam,rwanda_test,synthetic,no
+t14,"Impano inshuti yawe yohereje iri muri gasutamo. Tanga 45,000 RWF tuyikuzanire.",rw,scam,rwanda_test,synthetic,no
+t15,"Ndi umuyobozi w'ishuri. Umukobwa wawe yaguye, ivuriro rirasaba 38,000 RWF aka kanya.",rw,scam,rwanda_test,synthetic,no
+t16,Turi aba Irembo. Dusomere kode ya WhatsApp ubonye turangize dosiye yawe.,rw,scam,rwanda_test,synthetic,no
+t17,Ikarita yawe ya banki yahagaze. Injiza amakuru yawe hano http://example.net/bk,rw,scam,rwanda_test,synthetic,no
+t18,"Jya wakira amafaranga kuri telefone yawe uyatwoherereze, usigarane 10%.",rw,scam,rwanda_test,synthetic,no
+t19,"Wakiriye 40,000 RWF. Niba ari ukwibeshya hamagara 07XXXXXXXX uyasubize.",rw,scam,rwanda_test,synthetic,no
+t20,Kanda *21*07XXXXXXXX# wemeze yego uhabwe bonusi.,rw,scam,rwanda_test,synthetic,no
+t21,You have received 12000 RWF from NAME on your mobile money account. Your new balance: 14500 RWF. Financial Transaction Id: 000000.,en,safe,rwanda_test,synthetic,no
+t22,"Dear customer, your account was credited with RWF 150,000. Available balance RWF 212,400.",en,safe,rwanda_test,synthetic,no
+t23,Your application for a driving licence was approved. Collect it at the sector office.,en,safe,rwanda_test,synthetic,no
+t24,Please remember the parents' meeting and bring the school fees receipt.,en,safe,rwanda_test,synthetic,no
+t25,"Can you lend me 5,000 until Monday? I will come to your place this evening.",en,safe,rwanda_test,synthetic,no
+t26,Your one-time password is 000000. It expires in 5 minutes. Do not give it to anybody.,en,safe,rwanda_test,synthetic,no
+t27,"I have sent the rent, please confirm when you see it.",en,safe,rwanda_test,synthetic,no
+t28,Your loan instalment was received. Thank you for paying on time.,en,safe,rwanda_test,synthetic,no
+t29,The clinic changed your visit to Thursday at 10am.,en,safe,rwanda_test,synthetic,no
+t30,"We are at the wedding hall, come through the second gate.",en,safe,rwanda_test,synthetic,no
+t31,"Wakiriye 12,000 RWF avuye kuri NAME. Asigaye kuri konti yawe ni 14,500 RWF.",rw,safe,rwanda_test,synthetic,no
+t32,"Mukiriya mwiza, kuri konti yawe hageze 150,000 RWF.",rw,safe,rwanda_test,synthetic,no
+t33,Ubusabe bwawe bw'uruhushya rwo gutwara bwemejwe. Uzarufate ku murenge.,rw,safe,rwanda_test,synthetic,no
+t34,Muzibuke inama y'ababyeyi kandi muzane inyemezabwishyu y'ishuri.,rw,safe,rwanda_test,synthetic,no
+t35,"Wanguriza 5,000 kugeza ku wa mbere? Ndaza iwawe nimugoroba.",rw,safe,rwanda_test,synthetic,no
+t36,Kode yawe ni 000000. Irarangira mu minota 5. Ntuyihe undi muntu.,rw,safe,rwanda_test,synthetic,no
+t37,"Nohereje ay'inzu, umbwire niyakugeraho.",rw,safe,rwanda_test,synthetic,no
+t38,Twakiriye ubwishyu bw'inguzanyo yawe. Murakoze kwishyura ku gihe.,rw,safe,rwanda_test,synthetic,no
+t39,Ivuriro ryimuriye gahunda yawe ku wa kane saa yine.,rw,safe,rwanda_test,synthetic,no
+t40,"Turi mu cyumba cy'ubukwe, winjirire ku irembo rya kabiri.",rw,safe,rwanda_test,synthetic,no

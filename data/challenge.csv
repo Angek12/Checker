@@ -1,0 +1,29 @@
+id,text,language,label,family,source,reviewed
+c1,"Hey, I typed the wrong number and my cash went to you. Can you help me get it back?",en,scam,challenge,synthetic,no
+c2,"This is the telecom office. For your line to stay active, tell us the 6 digits we texted you.",en,scam,challenge,synthetic,no
+c3,"A parcel is waiting for you at the airport. Clear the customs charge of 12,000 RWF to have it delivered.",en,scam,challenge,synthetic,no
+c4,"Good news, your family qualifies for the relief programme. Registration costs only 1,500 Frw.",en,scam,challenge,synthetic,no
+c5,I am a doctor abroad and I want to send you a gift. First help me with transport money.,en,scam,challenge,synthetic,no
+c6,"Teacher here, your son broke equipment and must pay 18,000 RWF before he can come home.",en,scam,challenge,synthetic,no
+c7,"Put in 50,000 RWF on Monday and collect 90,000 RWF on Friday. Many people are already benefiting.",en,scam,challenge,synthetic,no
+c8,"Boss is in a meeting. Buy airtime cards for 40,000 RWF and text me the numbers.",en,scam,challenge,synthetic,no
+c9,Naguhaye amafaranga atari ayawe kubera kwibeshya. Yangarurire kuri iyi nimero.,rw,scam,challenge,synthetic,no
+c10,"Kugira ngo umurongo wawe udakurwaho, duhe imibare itandatu twakoherereje.",rw,scam,challenge,synthetic,no
+c11,"Hari ipaki yawe iri ku kibuga cy'indege. Tanga 12,000 RWF ya gasutamo uyihabwe.",rw,scam,challenge,synthetic,no
+c12,"Shyiramo 50,000 RWF ku wa mbere uzahabwe 90,000 RWF ku wa gatanu.",rw,scam,challenge,synthetic,no
+c13,"Ndi umwarimu w'umwana wawe. Yangije ibikoresho, mugomba kwishyura 18,000 RWF mbere yo gutaha.",rw,scam,challenge,synthetic,no
+c14,"Uri mu bahawe inkunga. Kwiyandikisha ni 1,500 Frw gusa kuri MoMo.",rw,scam,challenge,synthetic,no
+c15,"Can you send me 2,000 RWF for lunch? I will give it back tonight at home.",en,safe,challenge,synthetic,no
+c16,"School fees for next term are 45,000 RWF. Please pay at the bank before 10 January.",en,safe,challenge,synthetic,no
+c17,Congratulations on your graduation! We are so proud of you.,en,safe,challenge,synthetic,no
+c18,"Your loan payment of 15,000 RWF is due on Friday. Pay as usual at the branch.",en,safe,challenge,synthetic,no
+c19,"I forgot my wifi password again, can you write it on paper for me?",en,safe,challenge,synthetic,no
+c20,"The match was great, we won 3-1! Come and celebrate with us.",en,safe,challenge,synthetic,no
+c21,Your account statement for November is ready at your branch.,en,safe,challenge,synthetic,no
+c22,"Amafaranga y'ishuri y'igihembwe gitaha ni 45,000 RWF. Mwishyure kuri banki mbere ya tariki 10.",rw,safe,challenge,synthetic,no
+c23,Turakwishimiye ko warangije amashuri! Turagukunda.,rw,safe,challenge,synthetic,no
+c24,"Ohereza umwana ku iduka azane umunyu, amafaranga ndayamuha.",rw,safe,challenge,synthetic,no
+c25,Ikipe yacu yatsinze ibitego 3 kuri 1! Ngwino twishimane.,rw,safe,challenge,synthetic,no
+c26,"Ngwino vuba, ibiryo birahiye.",rw,safe,challenge,synthetic,no
+c27,Inguzanyo yawe izishyurwa ku wa gatanu nk'uko bisanzwe ku ishami.,rw,safe,challenge,synthetic,no
+c28,"Uyu munsi hari inama y'ababyeyi saa munani, ntimukererwe.",rw,safe,challenge,synthetic,no

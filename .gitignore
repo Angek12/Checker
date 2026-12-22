@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+db.sqlite3
+staticfiles/
+backend/model/
+.env
+docs/INTERVIEW_GUIDE.md

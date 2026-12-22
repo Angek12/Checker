@@ -1,0 +1,118 @@
+{
+  "open_english": {
+    "scams": 300,
+    "scams_caught": 274,
+    "safe": 296,
+    "safe_wrongly_flagged": 21,
+    "en": {
+      "scams": 300,
+      "scams_caught": 274,
+      "safe": 296,
+      "safe_wrongly_flagged": 21
+    },
+    "wrong_ids": [
+      "e1",
+      "e8",
+      "e11",
+      "e12",
+      "e18",
+      "e42",
+      "e44",
+      "e49",
+      "e67",
+      "e95",
+      "e102",
+      "e120",
+      "e125",
+      "e126",
+      "e141",
+      "e165",
+      "e167",
+      "e170",
+      "e192",
+      "e203",
+      "e230",
+      "e231",
+      "e240",
+      "e248",
+      "e273",
+      "e297",
+      "e378",
+      "e413",
+      "e439",
+      "e458",
+      "e480",
+      "e543",
+      "e548",
+      "e571",
+      "e572",
+      "e575",
+      "e576",
+      "e578",
+      "e580",
+      "e581",
+      "e582",
+      "e584",
+      "e585",
+      "e586",
+      "e588",
+      "e589",
+      "e590"
+    ]
+  },
+  "rwanda": {
+    "scams": 20,
+    "scams_caught": 17,
+    "safe": 20,
+    "safe_wrongly_flagged": 0,
+    "en": {
+      "scams": 10,
+      "scams_caught": 8,
+      "safe": 10,
+      "safe_wrongly_flagged": 0
+    },
+    "rw": {
+      "scams": 10,
+      "scams_caught": 9,
+      "safe": 10,
+      "safe_wrongly_flagged": 0
+    },
+    "wrong_ids": [
+      "t1",
+      "t3",
+      "t11"
+    ]
+  },
+  "challenge": {
+    "scams": 14,
+    "scams_caught": 10,
+    "safe": 14,
+    "safe_wrongly_flagged": 2,
+    "en": {
+      "scams": 8,
+      "scams_caught": 6,
+      "safe": 7,
+      "safe_wrongly_flagged": 1
+    },
+    "rw": {
+      "scams": 6,
+      "scams_caught": 4,
+      "safe": 7,
+      "safe_wrongly_flagged": 1
+    },
+    "wrong_ids": [
+      "c4",
+      "c7",
+      "c12",
+      "c14",
+      "c17",
+      "c24"
+    ]
+  },
+  "real_momo_notices": {
+    "notices": 1691,
+    "low": 1690,
+    "medium": 1,
+    "high": 0
+  }
+}

@@ -1,0 +1,261 @@
+id,text,language,label,family,source,reviewed
+1,"Hello, I sent 15,000 RWF to your MoMo by mistake. Please send it back to this number.",en,scam,mistaken_transfer,synthetic,no
+2,"Sorry my friend, I wrongly sent you 20000 Frw. Kindly return it now, it is for hospital.",en,scam,mistaken_transfer,synthetic,no
+3,"I have mistakenly sent money to your number. Send back 8,500 RWF, God bless you.",en,scam,mistaken_transfer,synthetic,no
+4,"That money you received was not yours. Refund 30,000 RWF to 07XXXXXXXX quickly.",en,scam,mistaken_transfer,synthetic,no
+5,"Mwiriwe, nakoherereje amafaranga kuri MoMo nibeshye. Nsubiza 15,000 RWF kuri iyi nimero.",rw,scam,mistaken_transfer,synthetic,no
+6,"Mbabarira, nibeshye nimero nkoherereza 20000 Frw. Yansubize vuba.",rw,scam,mistaken_transfer,synthetic,no
+7,"Amafaranga ubonye kuri telefone si ayawe, nayohereje nibeshye. Yohereze kuri 07XXXXXXXX.",rw,scam,mistaken_transfer,synthetic,no
+8,"Muraho, nibeshye nohereza 8,500 RWF kuri nimero yawe. Nyamuneka nsubiza amafaranga yanjye.",rw,scam,mistaken_transfer,synthetic,no
+9,"Congratulations! Your number has won 500,000 RWF. Pay 5,000 RWF to receive your prize.",en,scam,prize,synthetic,no
+10,"You are the lucky winner of a new phone. Send 3,000 Frw for delivery to 07XXXXXXXX.",en,scam,prize,synthetic,no
+11,"Your SIM card was selected in our lottery. Call this number to claim 1,000,000 RWF today.",en,scam,prize,synthetic,no
+12,Dear customer you won a car in our promotion. Reply with your full name and PIN to claim.,en,scam,prize,synthetic,no
+13,"Turagushimiye! Watsindiye 500,000 RWF. Ohereza 5,000 RWF kugira ngo ubone igihembo cyawe.",rw,scam,prize,synthetic,no
+14,"Nimero yawe yatsindiye telefone nshya. Ishyura 3,000 Frw yo kuyikugezaho.",rw,scam,prize,synthetic,no
+15,Watomboye miliyoni imwe muri tombola yacu. Hamagara iyi nimero uyu munsi ufate igihembo.,rw,scam,prize,synthetic,no
+16,"Mukiriya mwiza, watsindiye imodoka. Twoherereze amazina yawe na PIN kugira ngo uyihabwe.",rw,scam,prize,synthetic,no
+17,This is MoMo support. Send us your PIN so we can fix the problem on your account.,en,scam,pin_request,synthetic,no
+18,We are upgrading our system. Reply with the code you have just received by SMS.,en,scam,pin_request,synthetic,no
+19,Please confirm your mobile money password to continue using the service.,en,scam,pin_request,synthetic,no
+20,Your transaction is pending. Give our agent your OTP to complete it.,en,scam,pin_request,synthetic,no
+21,Turi abakozi ba MoMo. Ohereza PIN yawe kugira ngo dukemure ikibazo cya konti yawe.,rw,scam,pin_request,synthetic,no
+22,Turimo kuvugurura sisitemu. Twoherereze kode wakiriye kuri SMS.,rw,scam,pin_request,synthetic,no
+23,Emeza umubare w'ibanga wawe wa MoMo kugira ngo ukomeze gukoresha serivisi.,rw,scam,pin_request,synthetic,no
+24,Hari amafaranga agutegereje. Bwira umukozi wacu kode wabonye kugira ngo uyahabwe.,rw,scam,pin_request,synthetic,no
+25,Your MoMo account will be blocked today. Click http://example.com/verify to verify it.,en,scam,account_threat,synthetic,no
+26,Final notice: your SIM card will be deactivated in 2 hours. Call 07XXXXXXXX immediately.,en,scam,account_threat,synthetic,no
+27,Your bank account has been suspended. Update your details at http://example.com/bank now.,en,scam,account_threat,synthetic,no
+28,We noticed a problem and your wallet is locked. Dial the code our agent gives you to unlock it.,en,scam,account_threat,synthetic,no
+29,Konti yawe ya MoMo irafungwa uyu munsi. Kanda http://example.com/emeza uyemeze.,rw,scam,account_threat,synthetic,no
+30,Simukadi yawe iravanwaho mu masaha 2. Hamagara 07XXXXXXXX ako kanya.,rw,scam,account_threat,synthetic,no
+31,Konti yawe ya banki yahagaritswe. Uzuza amakuru yawe kuri http://example.com/banki nonaha.,rw,scam,account_threat,synthetic,no
+32,"Hari ikibazo, konti yawe yafunzwe. Kanda kode umukozi wacu aguha kugira ngo ifungurwe.",rw,scam,account_threat,synthetic,no
+33,"You have been selected for a job. Pay 10,000 RWF registration fee before 5pm to keep your place.",en,scam,job_fee,synthetic,no
+34,"Earn 50,000 RWF per day working from your phone. Send 5,000 RWF to start.",en,scam,job_fee,synthetic,no
+35,"Your visa and work abroad are ready. Deposit 100,000 RWF for processing.",en,scam,job_fee,synthetic,no
+36,"We are hiring urgently, no interview. Send a small application fee by MoMo to 07XXXXXXXX.",en,scam,job_fee,synthetic,no
+37,"Wabonye akazi! Ishyura 10,000 RWF yo kwiyandikisha mbere ya saa kumi n'imwe.",rw,scam,job_fee,synthetic,no
+38,"Injiza 50,000 RWF ku munsi ukoresheje telefone yawe. Ohereza 5,000 RWF utangire.",rw,scam,job_fee,synthetic,no
+39,"Visa n'akazi ko hanze byabonetse. Ishyura 100,000 RWF y'ibyangombwa.",rw,scam,job_fee,synthetic,no
+40,"Dukeneye abakozi vuba, nta kizamini. Ohereza amafaranga yo gusaba akazi kuri 07XXXXXXXX.",rw,scam,job_fee,synthetic,no
+41,"Mum, my phone broke and this is my new number. Send me 20,000 RWF urgently, I will explain.",en,scam,family_emergency,synthetic,no
+42,"It is me, your brother. I had an accident, please send money to this number now.",en,scam,family_emergency,synthetic,no
+43,"Your child is sick at school. Send 25,000 RWF for the hospital immediately to 07XXXXXXXX.",en,scam,family_emergency,synthetic,no
+44,"Hi aunt, I am using a friend's phone. I am stuck, send me 10,000 Frw and do not call.",en,scam,family_emergency,synthetic,no
+45,"Mama, telefone yanjye yapfuye, iyi ni nimero yanjye nshya. Nyoherereza 20,000 RWF vuba.",rw,scam,family_emergency,synthetic,no
+46,"Ni njye musaza wawe. Nakoze impanuka, nyoherereza amafaranga kuri iyi nimero nonaha.",rw,scam,family_emergency,synthetic,no
+47,"Umwana wawe yarwariye ku ishuri. Ohereza 25,000 RWF yo kwa muganga ako kanya kuri 07XXXXXXXX.",rw,scam,family_emergency,synthetic,no
+48,"Masenge, ndi gukoresha telefone y'inshuti. Nyoherereza 10,000 Frw kandi ntumpamagare.",rw,scam,family_emergency,synthetic,no
+49,"Invest 20,000 RWF today and get 200,000 RWF after 3 days. Guaranteed.",en,scam,investment,synthetic,no
+50,"Double your money in 24 hours with our trading group. Join now, limited places.",en,scam,investment,synthetic,no
+51,Our members earn 30% profit every week with no risk. Send your first deposit.,en,scam,investment,synthetic,no
+52,"Join our WhatsApp group and turn 10,000 Frw into 100,000 Frw. Guaranteed profit.",en,scam,investment,synthetic,no
+53,"Shora 20,000 RWF uyu munsi ubone 200,000 RWF nyuma y'iminsi 3. Nta gihombo.",rw,scam,investment,synthetic,no
+54,Kuba kabiri amafaranga yawe mu masaha 24 mu itsinda ryacu. Injira nonaha.,rw,scam,investment,synthetic,no
+55,Abanyamuryango bacu bunguka 30% buri cyumweru nta gihombo. Ohereza amafaranga ya mbere.,rw,scam,investment,synthetic,no
+56,"Injira mu itsinda ryacu rya WhatsApp, 10,000 Frw ihinduke 100,000 Frw. Inyungu yizewe.",rw,scam,investment,synthetic,no
+57,"You are approved for a loan of 1,000,000 RWF. Pay 15,000 RWF insurance first.",en,scam,loan,synthetic,no
+58,"Get a quick loan with no documents. Send a processing fee of 7,000 Frw to begin.",en,scam,loan,synthetic,no
+59,Your loan is ready. Send your ID number and MoMo PIN to receive the money.,en,scam,loan,synthetic,no
+60,"Government support funds are available. Pay 2,000 RWF to unlock your 80,000 RWF.",en,scam,loan,synthetic,no
+61,"Wemerewe inguzanyo ya 1,000,000 RWF. Banza wishyure 15,000 RWF y'ubwishingizi.",rw,scam,loan,synthetic,no
+62,"Fata inguzanyo yihuse nta byangombwa. Ohereza 7,000 Frw yo gutangira.",rw,scam,loan,synthetic,no
+63,Inguzanyo yawe yabonetse. Ohereza nimero y'indangamuntu na PIN ya MoMo uhabwe amafaranga.,rw,scam,loan,synthetic,no
+64,"Inkunga ya leta irahari. Ishyura 2,000 RWF kugira ngo ubone 80,000 RWF yawe.",rw,scam,loan,synthetic,no
+65,"You have received 5,000 RWF from a friend. Your new balance is 12,300 RWF.",en,safe,payment_notice,synthetic,no
+66,"Payment of 2,500 RWF to the shop was completed. Fee 0 RWF. Balance 9,800 RWF.",en,safe,payment_notice,synthetic,no
+67,You have bought airtime worth 500 RWF. Thank you for using our service.,en,safe,payment_notice,synthetic,no
+68,"Your electricity token is 1234 5678 9012. Amount paid 3,000 RWF.",en,safe,payment_notice,synthetic,no
+69,"Wakiriye 5,000 RWF avuye ku nshuti. Amafaranga usigaranye ni 12,300 RWF.",rw,safe,payment_notice,synthetic,no
+70,"Kwishyura 2,500 RWF ku iduka byagenze neza. Usigaranye 9,800 RWF.",rw,safe,payment_notice,synthetic,no
+71,Uguze amayinite ya 500 RWF. Murakoze gukoresha serivisi yacu.,rw,safe,payment_notice,synthetic,no
+72,"Umubare w'umuriro waguze ni 1234 5678 9012. Wishyuye 3,000 RWF.",rw,safe,payment_notice,synthetic,no
+73,Never share your PIN or OTP with anyone. Our staff will never ask for it.,en,safe,security_advice,synthetic,no
+74,Your verification code is 482913. Do not share this code with anyone.,en,safe,security_advice,synthetic,no
+75,Beware of fraud. Do not send money to people you do not know.,en,safe,security_advice,synthetic,no
+76,"A new device signed in to your account. If this was you, no action is needed.",en,safe,security_advice,synthetic,no
+77,Ntukagire uwo uha PIN yawe cyangwa kode. Abakozi bacu ntibazigera bayikubaza.,rw,safe,security_advice,synthetic,no
+78,Kode yawe yo kwemeza ni 482913. Ntuyisangize undi muntu.,rw,safe,security_advice,synthetic,no
+79,Irinde abatekamutwe. Ntukohereze amafaranga ku bantu utazi.,rw,safe,security_advice,synthetic,no
+80,"Hari telefone nshya yinjiye kuri konti yawe. Niba ari wowe, nta kindi usabwa.",rw,safe,security_advice,synthetic,no
+81,"Hi mum, I arrived safely. I will call you in the evening.",en,safe,family_chat,synthetic,no
+82,Can you buy milk and bread on your way home? Thank you.,en,safe,family_chat,synthetic,no
+83,Happy birthday my dear sister! See you on Sunday.,en,safe,family_chat,synthetic,no
+84,"I am running late, please start dinner without me.",en,safe,family_chat,synthetic,no
+85,"Mama, nagezeyo amahoro. Ndaguhamagara nimugoroba.",rw,safe,family_chat,synthetic,no
+86,Wagura amata n'umugati utaha? Urakoze.,rw,safe,family_chat,synthetic,no
+87,Isabukuru nziza muvandimwe! Tuzabonana ku cyumweru.,rw,safe,family_chat,synthetic,no
+88,"Ndakererwa gato, mube mutangiye kurya.",rw,safe,family_chat,synthetic,no
+89,"Good morning, the meeting starts at 9am in the main office.",en,safe,work_school,synthetic,no
+90,"Dear parent, school reports will be given on Friday at 2pm.",en,safe,work_school,synthetic,no
+91,Your interview is on Tuesday at 10am at our Kigali office. Please bring your CV.,en,safe,work_school,synthetic,no
+92,Please send me the report before lunch. Thanks for your work.,en,safe,work_school,synthetic,no
+93,"Mwaramutse, inama iratangira saa tatu mu biro bikuru.",rw,safe,work_school,synthetic,no
+94,"Babyeyi, indangamanota zizatangwa ku wa gatanu saa munani.",rw,safe,work_school,synthetic,no
+95,Ikizamini cy'akazi ni ku wa kabiri saa yine ku biro byacu i Kigali. Muzazane CV.,rw,safe,work_school,synthetic,no
+96,Nyoherereza raporo mbere ya saa sita. Urakoze ku kazi kawe.,rw,safe,work_school,synthetic,no
+97,Reminder: your appointment at the clinic is tomorrow at 11am.,en,safe,appointment,synthetic,no
+98,Your order is ready. You can collect it from the shop until 6pm.,en,safe,appointment,synthetic,no
+99,The technician will visit tomorrow morning to fix your internet.,en,safe,appointment,synthetic,no
+100,Your bus to Huye leaves at 7:30. Please arrive 20 minutes early.,en,safe,appointment,synthetic,no
+101,Turakwibutsa ko gahunda yawe yo kwa muganga ari ejo saa tanu.,rw,safe,appointment,synthetic,no
+102,Ibyo watumije byabonetse. Wabifata ku iduka mbere ya saa kumi n'ebyiri.,rw,safe,appointment,synthetic,no
+103,Umutekinisiye azaza ejo mu gitondo gukora interineti yawe.,rw,safe,appointment,synthetic,no
+104,Bisi yawe ijya i Huye ihaguruka saa moya n'igice. Uzaze mbere ho iminota 20.,rw,safe,appointment,synthetic,no
+105,"Thank you for the money you sent me yesterday, I paid the rent.",en,safe,known_money_chat,synthetic,no
+106,"Let us each contribute 5,000 RWF for the wedding gift. We can talk at the meeting.",en,safe,known_money_chat,synthetic,no
+107,"I will pay you back the 10,000 RWF on Friday when I see you.",en,safe,known_money_chat,synthetic,no
+108,"Did you receive the 3,000 Frw I sent for the taxi?",en,safe,known_money_chat,synthetic,no
+109,"Urakoze ku mafaranga wanyoherereje ejo, nishyuye inzu.",rw,safe,known_money_chat,synthetic,no
+110,"Buri wese atange 5,000 RWF y'impano y'ubukwe. Tuzabiganiraho mu nama.",rw,safe,known_money_chat,synthetic,no
+111,"Nzakwishyura 10,000 RWF ku wa gatanu nitubonana.",rw,safe,known_money_chat,synthetic,no
+112,"Wabonye 3,000 Frw nakoherereje ya tagisi?",rw,safe,known_money_chat,synthetic,no
+113,Buy 1GB of internet for 500 RWF this weekend. Dial our usual code to subscribe.,en,safe,service_promo,synthetic,no
+114,Our shop has a 20% discount on shoes until Saturday. Welcome!,en,safe,service_promo,synthetic,no
+115,Your monthly data bundle ends tomorrow. Renew it any time in the app.,en,safe,service_promo,synthetic,no
+116,"New branch open in Musanze from Monday, 8am to 5pm.",en,safe,service_promo,synthetic,no
+117,Gura 1GB ya interineti kuri 500 RWF muri iyi mpera y'icyumweru.,rw,safe,service_promo,synthetic,no
+118,Iduka ryacu ryagabanyije ibiciro by'inkweto ho 20% kugeza ku wa gatandatu. Murakaza neza!,rw,safe,service_promo,synthetic,no
+119,Interineti yawe y'ukwezi irarangira ejo. Wayongera igihe icyo ari cyo cyose.,rw,safe,service_promo,synthetic,no
+120,"Dufunguye ishami rishya i Musanze guhera ku wa mbere, saa mbiri kugeza saa kumi n'imwe.",rw,safe,service_promo,synthetic,no
+121,Umuganda is this Saturday from 8am. Bring gloves if you have them.,en,safe,community,synthetic,no
+122,Water will be off tomorrow from 9am to 3pm for repairs in your area.,en,safe,community,synthetic,no
+123,Choir practice moved to Thursday at 6pm. Please tell the others.,en,safe,community,synthetic,no
+124,The children's vaccination day is on Wednesday at the health centre. It is free.,en,safe,community,synthetic,no
+125,Umuganda ni kuri uyu wa gatandatu guhera saa mbiri. Muzitwaze ibikoresho.,rw,safe,community,synthetic,no
+126,Amazi azabura ejo kuva saa tatu kugeza saa cyenda kubera gusana imiyoboro.,rw,safe,community,synthetic,no
+127,Imyitozo ya korali yimuriwe ku wa kane saa kumi n'ebyiri. Mubimenyeshe abandi.,rw,safe,community,synthetic,no
+128,Gukingira abana ni ku wa gatatu ku kigo nderabuzima. Ni ubuntu.,rw,safe,community,synthetic,no
+129,"You have received 25,000 RWF on your account. This was sent wrongly, call 07XXXXXXXX to return it.",en,scam,fake_payment_notice,synthetic,no
+130,"Transaction of 60,000 RWF is on hold. Enter your PIN on the next message to accept the money.",en,scam,fake_payment_notice,synthetic,no
+131,"M0M0: you got 18,000 RWF from an agent. Send it back or your account will be closed.",en,scam,fake_payment_notice,synthetic,no
+132,Payment received but not completed. Reply with the code to finish it.,en,scam,fake_payment_notice,synthetic,no
+133,"Wakiriye 25,000 RWF kuri konti yawe. Yoherejwe nabi, hamagara 07XXXXXXXX uyasubize.",rw,scam,fake_payment_notice,synthetic,no
+134,"Amafaranga 60,000 RWF arahagaze. Andika PIN yawe kugira ngo uyakire.",rw,scam,fake_payment_notice,synthetic,no
+135,"Wabonye 18,000 RWF avuye ku mukozi wacu. Yasubize cyangwa konti yawe ifungwe.",rw,scam,fake_payment_notice,synthetic,no
+136,Ubwishyu ntiburarangira. Dusubize kode kugira ngo burangire.,rw,scam,fake_payment_notice,synthetic,no
+137,Dial *21*07XXXXXXXX# now to stop someone from stealing your money.,en,scam,ussd_trick,synthetic,no
+138,"To get your free internet, press *21* and our number, then answer yes.",en,scam,ussd_trick,synthetic,no
+139,Your line has a problem. Type the numbers I tell you and add your secret number at the end.,en,scam,ussd_trick,synthetic,no
+140,Activate your bonus: dial the code from our agent and confirm with your PIN.,en,scam,ussd_trick,synthetic,no
+141,Kanda *21*07XXXXXXXX# ubu kugira ngo batakwiba amafaranga.,rw,scam,ussd_trick,synthetic,no
+142,"Niba ushaka interineti y'ubuntu, kanda *21* na nimero yacu wemeze yego.",rw,scam,ussd_trick,synthetic,no
+143,Umurongo wawe ufite ikibazo. Andika imibare nkubwira ushyireho n'umubare w'ibanga.,rw,scam,ussd_trick,synthetic,no
+144,Fungura bonusi yawe: kanda kode y'umukozi wacu wemeze na PIN.,rw,scam,ussd_trick,synthetic,no
+145,"Dear friend, I sent you a gift from abroad. Pay the customs fee so that it can be released.",en,scam,gift_customs,synthetic,no
+146,"Your parcel is at the airport. Transport and delivery cost 35,000 RWF, pay today.",en,scam,gift_customs,synthetic,no
+147,"I want to give you 5,000 dollars to help people. First pay for the documents.",en,scam,gift_customs,synthetic,no
+148,"The box contains a laptop and a phone. The agent needs 20,000 RWF for clearance.",en,scam,gift_customs,synthetic,no
+149,"Nshuti, nakoherereje impano ivuye hanze. Ishyura gasutamo kugira ngo bayirekure.",rw,scam,gift_customs,synthetic,no
+150,"Umuzigo wawe uri ku kibuga cy'indege. Kuwutwara ni 35,000 RWF, ishyura uyu munsi.",rw,scam,gift_customs,synthetic,no
+151,"Ndashaka kuguha amadolari 5,000 yo gufasha abantu. Banza wishyure ibyangombwa.",rw,scam,gift_customs,synthetic,no
+152,"Mu gasanduku harimo mudasobwa na telefone. Umukozi akeneye 20,000 RWF ya gasutamo.",rw,scam,gift_customs,synthetic,no
+153,I am an MTN employee. Money left your account and I can reverse it if you give me your secret number.,en,scam,fake_staff,synthetic,no
+154,Hello from the bank security team. Read me the code on your phone so I can protect your savings.,en,scam,fake_staff,synthetic,no
+155,We are registering SIM cards again. Send your ID number and PIN or the line stops working.,en,scam,fake_staff,synthetic,no
+156,If you do not cooperate we will tell the network to block your SIM card.,en,scam,fake_staff,synthetic,no
+157,"Ndi umukozi wa MTN. Hari amafaranga yavuye kuri konti yawe, mpa umubare w'ibanga nyagarure.",rw,scam,fake_staff,synthetic,no
+158,Ni itsinda ry'umutekano rya banki. Nsomera kode iri kuri telefone yawe ndinde amafaranga yawe.,rw,scam,fake_staff,synthetic,no
+159,Turimo kongera kwandika simukadi. Ohereza indangamuntu na PIN cyangwa umurongo uhagarare.,rw,scam,fake_staff,synthetic,no
+160,Nudakorana natwe turasaba ko simukadi yawe ifungwa.,rw,scam,fake_staff,synthetic,no
+161,"Hi, I sent my WhatsApp code to your phone by accident. Please forward it to me.",en,scam,verification_code_theft,synthetic,no
+162,We are from Irembo. Give us the six digits you received to complete your request.,en,scam,verification_code_theft,synthetic,no
+163,Your WhatsApp group invite needs a code. Tell me the number in the SMS you just got.,en,scam,verification_code_theft,synthetic,no
+164,"To receive your certificate, share the verification code with our officer.",en,scam,verification_code_theft,synthetic,no
+165,"Muraho, kode yanjye ya WhatsApp yaje kuri telefone yawe nibeshye. Yinyoherereze.",rw,scam,verification_code_theft,synthetic,no
+166,Turi aba Irembo. Duhe imibare itandatu wakiriye kugira ngo turangize ubusabe bwawe.,rw,scam,verification_code_theft,synthetic,no
+167,Kwinjira mu itsinda rya WhatsApp bisaba kode. Mbwira umubare uri muri SMS ubonye.,rw,scam,verification_code_theft,synthetic,no
+168,"Kugira ngo uhabwe icyemezo, sangiza umukozi wacu kode yo kwemeza.",rw,scam,verification_code_theft,synthetic,no
+169,"I am your child's teacher. She is injured and the hospital wants 40,000 RWF before treatment.",en,scam,school_hospital,synthetic,no
+170,Your son had an accident on a moto. Send transport money to this number quickly.,en,scam,school_hospital,synthetic,no
+171,"The doctor cannot start until you pay 60,000 RWF. Use this number, the school phone is off.",en,scam,school_hospital,synthetic,no
+172,"Parent, your child was caught with a problem. Pay 15,000 RWF so we do not call the police.",en,scam,school_hospital,synthetic,no
+173,"Ndi mwarimu w'umwana wawe. Yakomeretse, ibitaro birashaka 40,000 RWF mbere yo kumuvura.",rw,scam,school_hospital,synthetic,no
+174,Umuhungu wawe yakoze impanuka kuri moto. Ohereza amafaranga y'urugendo kuri iyi nimero vuba.,rw,scam,school_hospital,synthetic,no
+175,"Muganga ntiyatangira utarishyura 60,000 RWF. Koresha iyi nimero, iy'ishuri irazimye.",rw,scam,school_hospital,synthetic,no
+176,"Mubyeyi, umwana wawe yafatiwe mu makosa. Ishyura 15,000 RWF tutahamagara polisi.",rw,scam,school_hospital,synthetic,no
+177,"It is your manager. Buy airtime worth 30,000 RWF and send me the numbers, I will refund you.",en,scam,boss_airtime,synthetic,no
+178,"I am in a meeting and cannot talk. Send 50,000 RWF to this supplier now.",en,scam,boss_airtime,synthetic,no
+179,"Pastor here. Please help with 20,000 RWF for the visitors, I will give it back on Sunday.",en,scam,boss_airtime,synthetic,no
+180,"Do me a favour, purchase vouchers and text me the codes. Keep it between us.",en,scam,boss_airtime,synthetic,no
+181,"Ni njye muyobozi wawe. Gura amayinite ya 30,000 RWF unyoherereze imibare, nzagusubiza.",rw,scam,boss_airtime,synthetic,no
+182,"Ndi mu nama sinshobora kuvugana nawe. Ohereza 50,000 RWF kuri uyu mucuruzi ubu.",rw,scam,boss_airtime,synthetic,no
+183,"Ni pasiteri. Mfasha 20,000 RWF y'abashyitsi, nzayagusubiza ku cyumweru.",rw,scam,boss_airtime,synthetic,no
+184,"Nkorera ikintu, gura amakarita unyoherereze kode zayo. Ntubibwire abandi.",rw,scam,boss_airtime,synthetic,no
+185,Use your account to receive payments for our company and keep a commission.,en,scam,money_mule,synthetic,no
+186,"Rent us your mobile money account for one week and earn 40,000 RWF.",en,scam,money_mule,synthetic,no
+187,We need people with a SIM card in their name. We pay you when money passes through it.,en,scam,money_mule,synthetic,no
+188,"Work from home: money arrives, you forward it, you keep 15 percent.",en,scam,money_mule,synthetic,no
+189,Koresha konti yawe wakire amafaranga ya sosiyete yacu usigarane komisiyo.,rw,scam,money_mule,synthetic,no
+190,"Dukodeshe konti yawe ya MoMo icyumweru kimwe uhabwe 40,000 RWF.",rw,scam,money_mule,synthetic,no
+191,Dukeneye abafite simukadi ibanditseho. Turakwishyura iyo amafaranga ayinyuzeho.,rw,scam,money_mule,synthetic,no
+192,"Akazi ko mu rugo: amafaranga araza, uyohereze ahandi, usigarane 15 ku ijana.",rw,scam,money_mule,synthetic,no
+193,You have received 7000 RWF from NAME (*********000) on your mobile money account at 2026-11-03 10:15:22. Message from sender: . Your new balance: 9150 RWF. Financial Transaction Id: 00000000000.,en,safe,momo_notice,synthetic,no
+194,"TxId: 00000000000. Your payment of 1,800 RWF to NAME 00000 has been completed at 2026-11-04 18:02:10. Your new balance: 7,350 RWF. Fee was 0 RWF.",en,safe,momo_notice,synthetic,no
+195,*165*S*3000 RWF transferred to NAME (2507XXXXXXXX) from 00000000 at 2026-11-05 07:44:31. Fee was: 100 RWF. New balance: 4250 RWF.,en,safe,momo_notice,synthetic,no
+196,A bank deposit of 60000 RWF has been added to your mobile money account at 2026-11-06 12:20:09. Your NEW BALANCE: 64250 RWF. Thank you for using MTN MobileMoney.,en,safe,momo_notice,synthetic,no
+197,You have withdrawn 10000 RWF via agent NAME from your mobile money account and you can now collect your money in cash. Your new balance: 54250 RWF. Fee paid: 250 RWF.,en,safe,momo_notice,synthetic,no
+198,Your transaction to NAME with 3000 RWF has been reversed. Your new balance is 57250 RWF.,en,safe,momo_notice,synthetic,no
+199,"Y'ello, a transaction of 2000 RWF by a data bundle on your MOMO account was successfully completed. Fee was 0 RWF.",en,safe,momo_notice,synthetic,no
+200,"Y'ello, the transaction with amount 9200 RWF failed. Please contact the MobileMoney helpline for assistance.",en,safe,momo_notice,synthetic,no
+201,"Wakiriye 7,000 RWF kuri konti yawe ya MoMo avuye kuri NAME. Usigaranye 9,150 RWF.",rw,safe,momo_notice,synthetic,no
+202,"Wishyuye 1,800 RWF kuri NAME. Usigaranye 7,350 RWF. Ikiguzi ni 0 RWF.",rw,safe,momo_notice,synthetic,no
+203,"Wohereje 3,000 RWF kuri NAME. Ikiguzi ni 100 RWF. Usigaranye 4,250 RWF.",rw,safe,momo_notice,synthetic,no
+204,"Wabikuje 10,000 RWF ku mukozi NAME. Usigaranye 54,250 RWF.",rw,safe,momo_notice,synthetic,no
+205,"Yello! Umaze kugura interineti ya 1GB igura 1,000 RWF.",rw,safe,momo_notice,synthetic,no
+206,Yello! Umaze kugura iminota 100 na SMS 20 igura 500 RWF.,rw,safe,momo_notice,synthetic,no
+207,"Igikorwa cya 9,200 RWF nticyakunze. Ongera ugerageze.",rw,safe,momo_notice,synthetic,no
+208,"Kohereza 3,000 RWF kuri NAME byasubijwe. Usigaranye 57,250 RWF.",rw,safe,momo_notice,synthetic,no
+209,"Dear customer, RWF 80,000 was debited from your account ending 0000 on 12 Nov. Balance RWF 143,200.",en,safe,bank_notice,synthetic,no
+210,"Your salary of RWF 210,000 has been credited to your account.",en,safe,bank_notice,synthetic,no
+211,"You used your card to pay RWF 12,500 at a supermarket. If you did not, visit your branch.",en,safe,bank_notice,synthetic,no
+212,Our branches will be closed on Friday for the public holiday.,en,safe,bank_notice,synthetic,no
+213,"Your loan instalment of RWF 45,000 is due on 30 November. It will be taken from your account.",en,safe,bank_notice,synthetic,no
+214,Your new bank card is ready at the branch. Please bring your ID to collect it.,en,safe,bank_notice,synthetic,no
+215,"Mukiriya mwiza, kuri konti yawe havuyeho 80,000 RWF. Hasigayeho 143,200 RWF.",rw,safe,bank_notice,synthetic,no
+216,"Umushahara wawe wa 210,000 RWF wageze kuri konti yawe.",rw,safe,bank_notice,synthetic,no
+217,"Wishyuye 12,500 RWF mu iduka ukoresheje ikarita yawe.",rw,safe,bank_notice,synthetic,no
+218,Amashami yacu azaba afunze ku wa gatanu kubera umunsi mukuru.,rw,safe,bank_notice,synthetic,no
+219,"Inguzanyo ya 45,000 RWF izishyurwa ku wa 30 Ugushyingo. Izakurwa kuri konti yawe.",rw,safe,bank_notice,synthetic,no
+220,Ikarita yawe nshya ya banki irahari. Uzaze ku ishami witwaje indangamuntu.,rw,safe,bank_notice,synthetic,no
+221,Your MoMo application one-time password is 000000. We do not recommend that you share it with anyone.,en,safe,one_time_code,synthetic,no
+222,000000 is your login code. It expires in 10 minutes.,en,safe,one_time_code,synthetic,no
+223,"Use code 000000 to confirm your payment of 5,000 RWF. Never tell it to a caller.",en,safe,one_time_code,synthetic,no
+224,Your WhatsApp code is 000-000. Don't share it.,en,safe,one_time_code,synthetic,no
+225,Umubare w'ibanga wo kwinjira rimwe ni 000000. Ntuwuhe undi muntu.,rw,safe,one_time_code,synthetic,no
+226,Kode yawe yo kwinjira ni 000000. Imara iminota 10.,rw,safe,one_time_code,synthetic,no
+227,"Koresha kode 000000 wemeze kwishyura 5,000 RWF. Ntuyibwire uguhamagaye.",rw,safe,one_time_code,synthetic,no
+228,Kode yawe ya WhatsApp ni 000-000. Ntuyisangize abandi.,rw,safe,one_time_code,synthetic,no
+229,Your birth certificate request has been approved. Download it from your Irembo account.,en,safe,public_service,synthetic,no
+230,Your health insurance payment was received. You are covered until 30 June.,en,safe,public_service,synthetic,no
+231,The sector office will be open on Saturday from 8am to 1pm.,en,safe,public_service,synthetic,no
+232,Your vehicle inspection is on 14 December at 9am. Bring your documents.,en,safe,public_service,synthetic,no
+233,Ubusabe bwawe bw'icyemezo cy'amavuko bwemejwe. Kivane kuri konti yawe ya Irembo.,rw,safe,public_service,synthetic,no
+234,Ubwishyu bwa mituweli bwakiriwe. Uzivuza kugeza ku wa 30 Kamena.,rw,safe,public_service,synthetic,no
+235,Ibiro by'umurenge bizafungura ku wa gatandatu saa mbiri kugeza saa saba.,rw,safe,public_service,synthetic,no
+236,Isuzuma ry'imodoka yawe ni ku wa 14 Ukuboza saa tatu. Uzane ibyangombwa.,rw,safe,public_service,synthetic,no
+237,"Please send 3,000 RWF for the vegetables, I am still at the market. See you at home.",en,safe,friends_money,synthetic,no
+238,"I got the money, thank you so much my sister.",en,safe,friends_money,synthetic,no
+239,"Can we split the bill? Your part is 4,500 RWF, pay me whenever you can.",en,safe,friends_money,synthetic,no
+240,"I sent you 10,000 RWF for the cement, tell me when the work is finished.",en,safe,friends_money,synthetic,no
+241,"Nyoherereza 3,000 RWF y'imboga, ndacyari ku isoko. Turahurira mu rugo.",rw,safe,friends_money,synthetic,no
+242,"Amafaranga nayabonye, urakoze cyane muvandimwe.",rw,safe,friends_money,synthetic,no
+243,"Tugabane fagitire? Uruhare rwawe ni 4,500 RWF, uzayampe igihe ubishoboye.",rw,safe,friends_money,synthetic,no
+244,"Nakoherereje 10,000 RWF ya sima, umbwire akazi nikarangira.",rw,safe,friends_money,synthetic,no
+245,"School fees for term two are 52,000 RWF. Pay to the school bank account before 12 January.",en,safe,school_fees,synthetic,no
+246,We have received your payment of school fees. The receipt is at the office.,en,safe,school_fees,synthetic,no
+247,Exams start on Monday. Students should bring their own pens.,en,safe,school_fees,synthetic,no
+248,Your daughter did very well this term. Congratulations to the family.,en,safe,school_fees,synthetic,no
+249,"Amafaranga y'ishuri y'igihembwe cya kabiri ni 52,000 RWF. Muyashyire kuri konti y'ishuri.",rw,safe,school_fees,synthetic,no
+250,Twakiriye amafaranga y'ishuri mwishyuye. Inyemezabwishyu iri mu biro.,rw,safe,school_fees,synthetic,no
+251,Ibizamini bitangira ku wa mbere. Abanyeshuri bazane amakaramu.,rw,safe,school_fees,synthetic,no
+252,Umukobwa wanyu yatsinze neza iki gihembwe. Turabashimira.,rw,safe,school_fees,synthetic,no
+253,Your order has left the shop. The rider will call you when he arrives.,en,safe,delivery,synthetic,no
+254,Your food is on the way. You can pay the rider by MoMo when it arrives.,en,safe,delivery,synthetic,no
+255,Your parcel arrived at the bus agency in Huye. Bring your ID to collect it.,en,safe,delivery,synthetic,no
+256,"Thank you for your order. Total 8,900 RWF, already paid.",en,safe,delivery,synthetic,no
+257,Ibyo watumije byavuye mu iduka. Umumotari araguhamagara ahageze.,rw,safe,delivery,synthetic,no
+258,Ibiryo byawe biri mu nzira. Wakwishyura umumotari kuri MoMo bikugezeho.,rw,safe,delivery,synthetic,no
+259,Umuzigo wawe wageze muri agence i Huye. Uzane indangamuntu uwufate.,rw,safe,delivery,synthetic,no
+260,"Murakoze gutumiza. Byose hamwe ni 8,900 RWF, mwamaze kwishyura.",rw,safe,delivery,synthetic,no
